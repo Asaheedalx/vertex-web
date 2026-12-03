@@ -3,20 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vertex Nextgen Solutions | Software Engineering, Workflow Automation &amp; Network Infrastructure</title>
-  <meta name="description" content="Vertex Nextgen Solutions engineers custom web platforms, SaaS applications, AI business workflow automation, and enterprise network infrastructure nationwide." />
+  <title>Vertex Nextgen Solutions | Business Websites, Automation, AI Tools &amp; Networking</title>
+  <meta name="description" content="Vertex Nextgen Solutions helps businesses and institutions grow through professional websites, digital setup, business automation, custom portals, AI assistants, and reliable office networking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/svg+xml" href="images/vertex-mark.svg" />
   <script src="https://unpkg.com/feather-icons"></script>
 </head>
 <body>
 
-  <!-- Navigation -->
+  <!-- Top Corporate Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <a href="tel:+2348139489798"><i data-feather="phone"></i> +234 813 948 9798</a>
+        <a href="mailto:info@vertexnextgen.com.ng"><i data-feather="mail"></i> info@vertexnextgen.com.ng</a>
+        <span class="top-bar-loc"><i data-feather="map-pin"></i> Ibadan, Nigeria • Nationwide Service</span>
+      </div>
+      <div class="top-bar-right">
+        <span>CAC Registered (BN 9285120)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="#" class="brand">
-        <!-- Crisp Vector Interlocking V Emblem (Matching Official Vertex Nextgen Brand) -->
+      <a href="#home" class="brand">
         <div class="logo-svg-wrap">
-          <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M10 14L27 52H35L21 14H10Z" fill="#1e3a8a"/>
             <path d="M23 14L35 42L43 24H33L29 33L23 14Z" fill="#2563eb"/>
             <path d="M43 14L29 52H37L54 14H43Z" fill="#f59e0b"/>
@@ -28,224 +45,430 @@
         </div>
       </a>
 
-      <ul class="nav-links">
-        <li><a href="#services">Core Capabilities</a></li>
-        <li><a href="#syncra">Syncra School OS</a></li>
-        <li><a href="#founder">Leadership &amp; Standard</a></li>
-        <li><a href="#contact" class="btn-primary">Start a Project &rarr;</a></li>
-      </ul>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">What We Do</a></li>
+          <li><a href="#values">Trust &amp; Integrity</a></li>
+          <li><a href="#news">Latest News</a></li>
+          <li><a href="#contact" class="btn-primary btn-sm">Contact Us &rarr;</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <i data-feather="menu"></i>
+      </button>
     </div>
   </header>
 
   <!-- Hero Section -->
-  <section class="hero">
-    <div class="container">
-      <div class="badge-pill">Digital Systems • Workflow Automation • Network Architecture</div>
-      <h1>Engineering Resilient <span>Digital Infrastructure</span> for Modern Organizations.</h1>
-      <p>
-        We architect high-performance web applications, custom domain ecosystems, automated business workflows, and enterprise network infrastructures that eliminate manual bottlenecks and scale operations nationwide.
-      </p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Book a Technical Consultation &rarr;</a>
-        <a href="https://syncra.ng" target="_blank" rel="noopener noreferrer" class="btn-outline">Explore Syncra School OS &nearr;</a>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          Business Technology • Automation • Connectivity
+        </div>
+        <h1>
+          Smart Digital Solutions That Help Your Business <span class="text-amber">Work Faster &amp; Grow.</span>
+        </h1>
+        <p class="hero-sub">
+          We help businesses, schools, and growing organizations build a credible online presence, automate daily administrative work, deploy custom management portals, and maintain reliable office internet.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Request a Consultation &rarr;</a>
+          <a href="#services" class="btn-outline">Explore What We Do</a>
+        </div>
+
+        <div class="hero-proof">
+          <span><i data-feather="check-circle"></i> Direct, Accountable Delivery</span>
+          <span><i data-feather="check-circle"></i> Built for Nigerian Businesses</span>
+          <span><i data-feather="check-circle"></i> Ongoing Technical Support</span>
+        </div>
       </div>
 
-      <div class="trust-strip">
-        <div class="trust-item">
-          <strong>Full-Stack SaaS</strong>
-          <span>Custom Portals &amp; Multi-Tenant Apps</span>
+      <!-- Right-Side Business Impact Panel -->
+      <div class="hero-panel">
+        <div class="panel-header">
+          <span class="panel-label">How We Help Organizations</span>
+          <span class="status-badge">Available for Projects</span>
         </div>
-        <div class="trust-item">
-          <strong>Zero-Leak Automation</strong>
-          <span>API Integrations &amp; Smart Workflows</span>
+
+        <div class="spec-list">
+          <div class="spec-item">
+            <div class="spec-icon"><i data-feather="globe"></i></div>
+            <div>
+              <strong>Professional Online Presence</strong>
+              <p>Business websites, Google Maps setup, domain registration, and official company email.</p>
+            </div>
+          </div>
+
+          <div class="spec-item">
+            <div class="spec-icon"><i data-feather="zap"></i></div>
+            <div>
+              <strong>Automation &amp; AI Assistants</strong>
+              <p>Faster customer replies, automated bookings, invoicing, follow-ups, and document handling.</p>
+            </div>
+          </div>
+
+          <div class="spec-item">
+            <div class="spec-icon"><i data-feather="layers"></i></div>
+            <div>
+              <strong>Custom Portals &amp; Office Networks</strong>
+              <p>Staff portals, customer management dashboards, and stable office or campus Wi-Fi.</p>
+            </div>
+          </div>
         </div>
-        <div class="trust-item">
-          <strong>Network Engineering</strong>
-          <span>Routing, Wireless Links &amp; LAN Advisory</span>
-        </div>
-        <div class="trust-item">
-          <strong>NDPA 2023 Ready</strong>
-          <span>Registered Nigerian Technology Firm</span>
+
+        <div class="panel-footer">
+          <span>Ready to modernize your operations?</span>
+          <a href="#contact">Talk to Us &rarr;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Core Capabilities -->
-  <section id="services" class="section">
+  <!-- Sectors We Serve Strip -->
+  <section class="industries-strip">
     <div class="container">
-      <div class="section-header">
-        <span class="eyebrow">What We Engineer</span>
-        <h2>Focused, Execution-Level Technology Services.</h2>
-        <p>Every system we deploy is built for reliability, speed, and measurable return on investment.</p>
+      <div class="industries-inner">
+        <span class="industries-label">Who We Serve:</span>
+        <div class="industries-tags">
+          <span>Schools &amp; Colleges</span>
+          <span>Hotels &amp; Hospitality</span>
+          <span>Property &amp; Real Estate</span>
+          <span>Logistics Companies</span>
+          <span>Consultants &amp; Professionals</span>
+          <span>Small &amp; Growing Businesses</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us: Who We Are, Vision, Mission & Promise -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-intro">
+        <div>
+          <span class="eyebrow">About Vertex Nextgen Solutions</span>
+          <h2>Your Practical Partner for Business Technology &amp; Digital Growth.</h2>
+        </div>
+        <p>
+          Many capable businesses lose customers and waste hours every week because of outdated websites, scattered spreadsheets, slow customer replies, or unstable office internet. Vertex Nextgen Solutions exists to fix those operational gaps permanently—delivering clean, dependable systems tailored to how your organization actually runs.
+        </p>
       </div>
 
-      <div class="grid-3">
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon"><i data-feather="eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>To be the most trusted business technology and digital transformation partner for growing organizations and institutions across Nigeria.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon"><i data-feather="target"></i></div>
+          <h3>Our Mission</h3>
+          <p>To help businesses work smarter by building professional websites, automating repetitive daily tasks, and providing reliable network infrastructure.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon"><i data-feather="award"></i></div>
+          <h3>Our Promise</h3>
+          <p>Clear communication, honest pricing, strict respect for your data privacy, and dependable support long after your project goes live.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What We Do: 4 Core Pillars (Zero Overlap) -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">What We Do</span>
+        <h2>Four Focused Services. Zero Guesswork.</h2>
+        <p>Whether you are an individual launching online or an established organization modernizing operations, we build systems that deliver measurable results.</p>
+      </div>
+
+      <div class="grid-2">
         <!-- Pillar 1 -->
         <div class="service-card">
-          <div class="icon-box"><i data-feather="code"></i></div>
-          <h3>Custom Web, Domain &amp; App Engineering</h3>
+          <div class="icon-box"><i data-feather="globe"></i></div>
+          <h3>Websites &amp; Digital Business Setup</h3>
           <p>
-            End-to-end architecture and deployment of bespoke web applications, corporate portals, custom domain infrastructures, and cloud-hosted SaaS platforms.
+            Everything you need to look credible online and turn visitors into inquiries—from complete starter setups to full corporate and booking websites.
           </p>
           <ul class="feature-list">
-            <li>Custom business web apps &amp; client portals</li>
-            <li>Domain architecture, DNS routing &amp; SSL security</li>
-            <li>Payment gateway integration (Paystack &amp; Stripe)</li>
-            <li>Installable Progressive Web Apps (Android &amp; iOS)</li>
+            <li>Business, personal brand &amp; booking websites</li>
+            <li>Domain registration &amp; official company email</li>
+            <li>Google Business Profile (Maps &amp; Search) setup</li>
+            <li>Online payment integration (Paystack &amp; Monnify)</li>
           </ul>
+          <div class="service-target">
+            <strong>Ideal for:</strong> Consultants, schools, property agents, hotels, logistics firms, SMEs &amp; individuals.
+          </div>
         </div>
 
         <!-- Pillar 2 -->
         <div class="service-card">
-          <div class="icon-box"><i data-feather="cpu"></i></div>
-          <h3>AI &amp; Business Workflow Automation</h3>
+          <div class="icon-box"><i data-feather="layers"></i></div>
+          <h3>Custom Web Applications &amp; Portals</h3>
           <p>
-            Replace repetitive spreadsheet entry and manual follow-ups with intelligent automated pipelines connecting your forms, emails, CRM, and WhatsApp desk.
+            When spreadsheets and WhatsApp groups can no longer keep up, we build tailored web software designed around how your team actually works.
           </p>
           <ul class="feature-list">
-            <li>Automated lead capture &amp; instant client onboarding</li>
-            <li>Make.com, webhook &amp; custom REST API integrations</li>
-            <li>Automated invoicing, receipts &amp; reporting pipelines</li>
-            <li>AI-assisted customer support &amp; document workflows</li>
+            <li>Executive &amp; operations dashboards</li>
+            <li>Staff portals with role-based permissions</li>
+            <li>Customer &amp; client management systems (CRM)</li>
+            <li>Custom internal business &amp; inventory tools</li>
           </ul>
+          <div class="service-target">
+            <strong>Ideal for:</strong> Growing businesses and institutions needing structured internal systems.
+          </div>
         </div>
 
         <!-- Pillar 3 -->
         <div class="service-card">
-          <div class="icon-box"><i data-feather="wifi"></i></div>
-          <h3>Enterprise Networking &amp; Connectivity Advisory</h3>
+          <div class="icon-box"><i data-feather="cpu"></i></div>
+          <h3>Business Automation &amp; AI Assistants</h3>
           <p>
-            Practical, field-tested network design and advisory for offices, schools, and multi-site institutions requiring stable internet and secure local networks.
+            Stop losing leads to slow replies and manual paperwork. We combine smart workflows with practical AI tools trained on your business information.
           </p>
           <ul class="feature-list">
-            <li>Enterprise router configuration &amp; bandwidth control</li>
-            <li>Point-to-point wireless radio link planning</li>
-            <li>Structured office/campus LAN &amp; Wi-Fi architecture</li>
-            <li>ISP redundancy, failover &amp; network security audits</li>
+            <li>24/7 customer inquiry assistants &amp; instant replies</li>
+            <li>Automated bookings, invoices &amp; follow-ups</li>
+            <li>Document processing &amp; form data handling</li>
+            <li>Internal company knowledge &amp; SOP assistants</li>
           </ul>
+          <div class="service-target">
+            <strong>Ideal for:</strong> Teams handling daily inquiries, bookings, invoices &amp; repetitive admin work.
+          </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="service-card">
+          <div class="icon-box"><i data-feather="wifi"></i></div>
+          <h3>IT Consultancy, Procurement &amp; Networking</h3>
+          <p>
+            Honest technical guidance and hands-on setup for your physical IT—from choosing the right laptops and office hardware to building stable networks.
+          </p>
+          <ul class="feature-list">
+            <li>IT consultancy &amp; laptop/hardware procurement advisory</li>
+            <li>Complete office &amp; workstation IT setup</li>
+            <li>Structured office, hotel &amp; campus Wi-Fi/LAN</li>
+            <li>Backup internet failover &amp; wireless building links</li>
+          </ul>
+          <div class="service-target">
+            <strong>Ideal for:</strong> Offices, schools, hotels, organizations &amp; individuals setting up reliable IT.
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Flagship Product Spotlight: Syncra School OS -->
-  <section id="syncra" class="section section-alt">
+  <!-- Trust & Integrity (Core Values Section) -->
+  <section id="values" class="section section-dark">
+    <div class="container">
+      <div class="section-header section-header-dark">
+        <span class="eyebrow" style="color: #fbbf24;">Trust &amp; Integrity</span>
+        <h2>Built on Honesty, Accountability &amp; Lasting Relationships.</h2>
+        <p>Technology only delivers value when you can trust the people behind it. These four principles guide every project we take on.</p>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-item">
+          <div class="value-icon"><i data-feather="shield"></i></div>
+          <h3>Integrity First</h3>
+          <p>We never oversell features you don't need. You get honest advice, clear timelines, and transparent pricing before any work begins.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><i data-feather="lock"></i></div>
+          <h3>Data Privacy &amp; Ownership</h3>
+          <p>Your customer records, business data, and domain names belong 100% to you—handled in full compliance with Nigeria's NDPA 2023 standards.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><i data-feather="user-check"></i></div>
+          <h3>Direct Accountability</h3>
+          <p>No middlemen or disappearing freelancers. You work directly with the leadership team responsible for delivering and supporting your system.</p>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><i data-feather="headphones"></i></div>
+          <h3>Long-Term Support</h3>
+          <p>We don't vanish after launch. We train your staff, document your system clearly, and stay available whenever your business grows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flagship Product: Syncra School OS -->
+  <section id="products" class="section">
     <div class="container">
       <div class="spotlight-box">
         <div>
-          <span class="spotlight-tag">Flagship SaaS Product</span>
+          <span class="spotlight-tag">Our Flagship Product</span>
           <h2>Syncra™ School Operating System</h2>
           <p>
-            Engineered by Vertex Nextgen Solutions, Syncra is a 100% white-labeled operating system powering private primary, secondary, and international schools under their own custom web domains.
+            Developed by Vertex Nextgen Solutions, Syncra is an all-in-one, white-labeled school management platform powering private primary and secondary schools under their own brand and web address.
           </p>
-          <ul class="feature-list" style="color: #e2e8f0; margin-bottom: 1.8rem;">
-            <li>Automated master broadsheets &amp; QR-verified report cards</li>
-            <li>Real-time bursary ledger, debtor tracking &amp; Paystack receipts</li>
-            <li>Multi-ward parent mobile app &amp; 1-time gate pickup OTPs</li>
-            <li>Full-screen anti-cheat Computer-Based Testing (CBT) engine</li>
+          <ul class="feature-list feature-list-dark" style="margin-bottom: 1.8rem;">
+            <li>Automated result broadsheets &amp; verifiable report cards</li>
+            <li>Direct-to-school fee collection, receipts &amp; debtor tracking</li>
+            <li>Anti-cheat Computer-Based Testing (CBT) that works even if internet drops</li>
+            <li>Parent mobile portal, School Store tracking &amp; Gate Pickup security PINs</li>
           </ul>
           <a href="https://syncra.ng" target="_blank" rel="noopener noreferrer" class="btn-primary">
-            Visit Syncra.ng &amp; Book School Demo &nearr;
+            Visit Syncra.ng &nearr;
           </a>
         </div>
         <div class="spotlight-img">
-          <img src="images/project1-dashboard.png" alt="Syncra School OS & Vertex Admin Dashboard" />
+          <img src="images/syncra-preview.png" alt="Syncra School OS Dashboard and Mobile Portal" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Engineering Standard & Founder Leadership -->
-  <section id="founder" class="section">
+  <!-- Leadership -->
+  <section id="leadership" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Leadership &amp; Engineering Standard</span>
-        <h2>Built by Practitioners, Not Middlemen.</h2>
-        <p>
-          We design and deploy enterprise network infrastructure, custom business portals, and workflow systems remotely and on-site for organizations nationwide. You work directly with the specialist who architected, tested, and deployed your system.
-        </p>
+        <span class="eyebrow">Leadership</span>
+        <h2>Led by Hands-On Industry Experience.</h2>
       </div>
 
       <div class="founder-card">
-        <div class="founder-badge">Founder &amp; Lead Systems Architect</div>
-        <h3>Saheed Adewale Adepoju</h3>
-        <p class="founder-creds">
-          Systems Architect • Network & Infrastructure Operations Lead
-        </p>
-        <p class="founder-bio">
-          With hands-on telecommunications operations experience managing live base stations, wireless radio networks, and enterprise IT infrastructure—combined with full-stack cloud software engineering—Saheed founded Vertex Nextgen Solutions to bridge the gap between reliable physical connectivity and automated business software.
-        </p>
+        <div class="founder-avatar">
+          <img src="images/founder.jpg" alt="Saheed Adewale Adepoju" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="avatar-fallback">SA</div>
+        </div>
+        <div class="founder-body">
+          <div class="founder-badge">Founder &amp; Lead Systems Architect</div>
+          <h3>Saheed Adewale Adepoju</h3>
+          <p class="founder-creds">
+            Systems Architecture • Network Operations • Business Software Delivery
+          </p>
+          <p class="founder-bio">
+            With hands-on telecommunications operations experience managing live base stations, wireless networks, and business IT infrastructure—combined with modern software delivery—Saheed founded Vertex Nextgen Solutions to give Nigerian businesses reliable systems that work seamlessly every day.
+          </p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Consultation & Contact Section -->
+  <!-- Latest News & Insights -->
+  <section id="news" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Latest News &amp; Articles</span>
+        <h2>Notes from the Field.</h2>
+        <p>Real lessons from building websites, business systems, and office networks for Nigerian organizations.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="insight-card">
+          <div class="insight-meta">
+            <span class="insight-tag">Digital Setup</span>
+            <span class="insight-date">November 2026</span>
+          </div>
+          <h3>Why Running Ads Without a Proper Business Website Wastes Your Budget</h3>
+          <p>Before a serious client pays you, they check Google. If they find a personal Gmail address and no website, they move on to your competitor.</p>
+          <button type="button" class="insight-link" onclick="openArticle(0)">Read Article &rarr;</button>
+        </article>
+
+        <article class="insight-card">
+          <div class="insight-meta">
+            <span class="insight-tag">Business Automation</span>
+            <span class="insight-date">November 2026</span>
+          </div>
+          <h3>How Slow WhatsApp Replies Quietly Cost Hotels, Agents, and SMEs Clients</h3>
+          <p>Most businesses don't have a marketing problem. They have a response-time problem. Here is how simple automation fixes it.</p>
+          <button type="button" class="insight-link" onclick="openArticle(1)">Read Article &rarr;</button>
+        </article>
+
+        <article class="insight-card">
+          <div class="insight-meta">
+            <span class="insight-tag">Company Launch</span>
+            <span class="insight-date">November 2026</span>
+          </div>
+          <h3>Vertex Nextgen Launches Syncra, a Complete School Management Application</h3>
+          <p>Built for Nigerian primary and secondary schools, Syncra brings fee collection, report cards, parent portals, and offline-ready CBT into one branded platform.</p>
+          <button type="button" class="insight-link" onclick="openArticle(2)">Read Article &rarr;</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
   <section id="contact" class="section section-alt">
     <div class="container">
       <div class="contact-grid">
         <div class="contact-info-card">
-          <h3>Let’s Architect Your System</h3>
+          <span class="eyebrow" style="color: #fbbf24; margin-bottom: 0.6rem;">Get In Touch</span>
+          <h3>Let’s Discuss Your Project</h3>
           <p>
-            Need a custom web application, automated business workflow, domain setup, or network infrastructure consultation? Reach our engineering desk directly.
+            Tell us what you want to build, automate, or improve. We respond promptly with clear next steps and honest recommendations.
           </p>
 
           <div class="contact-method">
-            <a href="https://wa.me/2348139489798?text=Hello%20Vertex%20Nextgen%20Solutions%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">
-              WhatsApp Direct: +234 813 948 9798
+            <a href="tel:+2348139489798">
+              <i data-feather="phone"></i> Call / WhatsApp: +234 813 948 9798
             </a>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@vertexnextgen.com.ng" target="_blank" rel="noopener noreferrer">
-              Email: info@vertexnextgen.com.ng
+            <a href="mailto:info@vertexnextgen.com.ng">
+              <i data-feather="mail"></i> Email: info@vertexnextgen.com.ng
             </a>
-            <span style="color: #94a3b8; font-size: 0.88rem;">Coverage: Nationwide Deployment &amp; Remote Engineering</span>
+            <span class="contact-meta">
+              <i data-feather="map-pin"></i> Ibadan, Nigeria (Serving Clients Nationwide)
+            </span>
           </div>
 
-          <a href="https://wa.me/2348139489798?text=Hello%20Vertex%20Nextgen%20Solutions%2C%20I%20would%20like%20to%20start%20a%20project." target="_blank" rel="noopener noreferrer" class="btn-primary" style="background: #16a34a; width: 100%;">
-            Chat Instantly on WhatsApp
+          <a href="https://wa.me/2348139489798?text=Hello%20Vertex%20Nextgen%20Solutions%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            Chat Directly on WhatsApp
           </a>
         </div>
 
         <form id="contactForm" class="contact-form">
-          <div class="form-group">
-            <label for="name">Your Full Name *</label>
-            <input type="text" id="name" name="name" required placeholder="e.g. Adewale Ogunleye" />
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Full Name *</label>
+              <input type="text" id="name" name="name" required placeholder="e.g. Adewale Ogunleye" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="e.g. 0803 000 0000" />
+            </div>
           </div>
           <div class="form-group">
             <label for="email">Email Address *</label>
             <input type="email" id="email" name="email" required placeholder="you@company.com" />
           </div>
           <div class="form-group">
-            <label for="phone">Phone / WhatsApp Number *</label>
-            <input type="tel" id="phone" name="phone" required placeholder="e.g. 0803 000 0000" />
-          </div>
-          <div class="form-group">
-            <label for="service">Service Required</label>
+            <label for="service">How Can We Help You?</label>
             <select id="service" name="service">
-              <option value="Custom Web / App / Domain Development">Custom Web, App &amp; Domain Development</option>
-              <option value="AI & Business Workflow Automation">AI &amp; Business Workflow Automation</option>
-              <option value="Syncra School OS Deployment">Syncra School OS Deployment</option>
-              <option value="Network Infrastructure Advisory & Setup">Network Infrastructure Advisory &amp; Setup</option>
+              <option value="Websites & Digital Business Setup">Websites &amp; Digital Business Setup</option>
+              <option value="Custom Web Applications & Portals">Custom Web Applications &amp; Portals</option>
+              <option value="Business Automation & AI Assistants">Business Automation &amp; AI Assistants</option>
+              <option value="IT Consultancy, Procurement & Networking">IT Consultancy, Procurement &amp; Networking</option>
+              <option value="Syncra School OS">Syncra School OS (For Schools)</option>
+              <option value="General Inquiry">General Inquiry</option>
             </select>
           </div>
           <div class="form-group">
-            <label for="message">Project Brief *</label>
-            <textarea id="message" name="message" rows="4" required placeholder="Briefly describe what you want to build or automate..."></textarea>
+            <label for="message">Tell Us About Your Project *</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Briefly describe your business and what you want to achieve..."></textarea>
           </div>
-          <button type="submit" class="btn-primary" style="width: 100%;">Send Project Inquiry</button>
+          <button type="submit" class="btn-primary" style="width: 100%;">Send Message &rarr;</button>
           <div id="form-status"></div>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- Corporate Footer -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-grid footer-grid-4">
         <div>
-          <a href="#" class="brand" style="margin-bottom: 1rem;">
+          <a href="#home" class="brand" style="margin-bottom: 1rem;">
             <div class="logo-svg-wrap">
-              <svg width="32" height="32" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <svg width="30" height="30" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M10 14L27 52H35L21 14H10Z" fill="#1e3a8a"/>
                 <path d="M23 14L35 42L43 24H33L29 33L23 14Z" fill="#2563eb"/>
                 <path d="M43 14L29 52H37L54 14H43Z" fill="#f59e0b"/>
@@ -256,53 +479,168 @@
               <span>Solutions</span>
             </div>
           </a>
-          <p style="font-size: 0.88rem; max-width: 340px;">
-            Engineering custom software platforms, business workflow automation, and enterprise network solutions.
+          <p style="font-size: 0.86rem; max-width: 300px; line-height: 1.6;">
+            Delivering practical business websites, automation, custom web portals, AI tools, and reliable networking for organizations across Nigeria.
           </p>
         </div>
 
         <div>
-          <h4>Solutions</h4>
+          <h4>What We Do</h4>
           <ul>
-            <li><a href="#services">Web &amp; SaaS Engineering</a></li>
-            <li><a href="#services">Workflow Automation</a></li>
-            <li><a href="#services">Network Advisory</a></li>
-            <li><a href="https://syncra.ng" target="_blank" rel="noopener noreferrer">Syncra School OS</a></li>
+            <li><a href="#services">Business Web Development</a></li>
+            <li><a href="#services">Digital Business Setup</a></li>
+            <li><a href="#services">Business Automation &amp; AI</a></li>
+            <li><a href="#services">Custom Web Applications</a></li>
+            <li><a href="#services">Office &amp; Campus Networking</a></li>
           </ul>
         </div>
 
         <div>
-          <h4>Direct Desk</h4>
+          <h4>Company</h4>
           <ul>
-            <li><a href="https://wa.me/2348139489798" target="_blank" rel="noopener noreferrer">WhatsApp: +234 813 948 9798</a></li>
-            <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@vertexnextgen.com.ng" target="_blank" rel="noopener noreferrer">info@vertexnextgen.com.ng</a></li>
-            <li><a href="https://syncra.ng" target="_blank" rel="noopener noreferrer">syncra.ng</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#values">Trust &amp; Integrity</a></li>
+            <li><a href="#news">Latest News</a></li>
+            <li><a href="https://syncra.ng" target="_blank" rel="noopener noreferrer">Syncra School OS &nearr;</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li><a href="tel:+2348139489798">+234 813 948 9798</a></li>
+            <li><a href="mailto:info@vertexnextgen.com.ng">info@vertexnextgen.com.ng</a></li>
+            <li><span style="color: #94a3b8;">Ibadan, Nigeria</span></li>
+            <li><a href="https://wa.me/2348139489798" target="_blank" rel="noopener noreferrer">WhatsApp Desk &nearr;</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 Vertex Nextgen Solutions. All rights reserved.</p>
-        <p>Cloud &amp; Enterprise Infrastructure • Federal Republic of Nigeria</p>
+        <p>&copy; 2026 Vertex Nextgen Solutions (CAC BN 9285120). All rights reserved.</p>
+        <p>Ibadan, Nigeria • Serving Businesses Nationwide</p>
       </div>
     </div>
   </footer>
 
-  <a href="https://wa.me/2348139489798?text=Hello%20Vertex%20Nextgen%20Solutions" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
-    Chat on WhatsApp
+  <!-- In-Page News Reader Modal -->
+  <div id="articleModal" class="modal-overlay" onclick="closeArticle()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <button type="button" class="modal-close" onclick="closeArticle()" aria-label="Close">&times;</button>
+        <span id="modalTag" class="insight-tag"></span>
+        <h3 id="modalTitle"></h3>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-primary btn-sm" onclick="discussCurrentArticle()">Discuss This With Our Team &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compact Floating WhatsApp Button -->
+  <a href="https://wa.me/2348139489798?text=Hello%20Vertex%20Nextgen%20Solutions" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+    <i data-feather="message-circle"></i>
+    <span>WhatsApp</span>
   </a>
 
   <script>
     feather.replace();
 
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+    if (mobileMenuBtn && navLinks) {
+      mobileMenuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+      });
+      navLinks.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => navLinks.classList.remove('open'));
+      });
+    }
+
+    // News Reader Modal Content
+    let activeArticleService = 'Business Web Development';
+
+    const articles = [
+      {
+        tag: 'Digital Setup',
+        service: 'Websites & Digital Business Setup',
+        title: 'Why Running Ads Without a Proper Business Website Wastes Your Budget',
+        body: `
+          <p>Every week, good businesses spend money on Instagram and Facebook ads, only to wonder why people ask for prices and disappear. Most of the time, the problem is not the product. It is what happens the moment a serious buyer searches your business name on Google.</p>
+          <p>If your company does not show up on Google Maps, has no website explaining what you do, and sends invoices from a personal Gmail address, corporate clients and high-value buyers hesitate. They assume the business is either too small or not properly structured.</p>
+          <p>Before spending heavily on ads, put four basics in place: a registered domain name, an official company email (like info@yourcompany.com), a verified Google Business Profile so people can find you easily, and a clean website that answers common questions and collects inquiries.</p>
+          <p>Once that foundation is live, every referral and every advert works twice as hard because your business looks as credible online as it is in person.</p>
+        `
+      },
+      {
+        tag: 'Business Automation',
+        service: 'Business Automation & AI Assistants',
+        title: 'How Slow WhatsApp Replies Quietly Cost Hotels, Agents, and SMEs Clients',
+        body: `
+          <p>Think about the last time you messaged three businesses on WhatsApp to ask for a room rate, a property inspection, or a delivery quote. You almost certainly bought from the one that replied clearly within two minutes, not the one that replied "Hello sir, how may I help you?" six hours later.</p>
+          <p>For busy owners and small teams, replying immediately to every message while also typing invoices, confirming bookings, and chasing follow-ups is impossible to sustain manually. Good leads get buried under new chats and forgotten by the next morning.</p>
+          <p>Business automation fixes this without replacing your personal touch. Incoming inquiries get an instant, helpful response, bookings are logged and confirmed automatically, invoices go out on time, and your team gets a clean list of who actually needs a human call.</p>
+          <p>You stop losing paying customers simply because your phone was busy or your staff had closed for the day.</p>
+        `
+      },
+      {
+        tag: 'Company Launch',
+        service: 'Syncra School OS',
+        title: 'Vertex Nextgen Launches Syncra, a Complete School Management Application',
+        body: `
+          <p>In November 2026, Vertex Nextgen Solutions officially launched Syncra (syncra.ng), a full school management application built specifically for Nigerian primary and secondary schools.</p>
+          <p>Too many schools still juggle separate tools: one vendor for school fees, another for result computation, manual notebooks for the school store, and noisy WhatsApp groups for parent updates. Syncra brings all of these into one white-labeled portal running under the school's own name, crest, and web address.</p>
+          <p>From day one, the first version includes direct-to-school fee collection via Paystack, Monnify, and bank transfer verification, automatic debtor result locks, 30-second master broadsheets, QR-verified report cards, a School Store POS, Gate Pickup security PINs, and an anti-cheat CBT exam system that keeps working even if campus internet drops mid-exam.</p>
+          <p>Schools can run Primary and Secondary as separate isolated portals or as one unified workspace, with full onboarding completed within 48 hours of receiving their student list.</p>
+        `
+      }
+    ];
+
+    function openArticle(index) {
+      const item = articles[index];
+      if (!item) return;
+      activeArticleService = item.service;
+      document.getElementById('modalTag').textContent = item.tag;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalBody').innerHTML = item.body;
+      document.getElementById('articleModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeArticle() {
+      document.getElementById('articleModal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function discussCurrentArticle() {
+      closeArticle();
+      const serviceSelect = document.getElementById('service');
+      const nameInput = document.getElementById('name');
+      const formEl = document.getElementById('contactForm');
+
+      if (serviceSelect && activeArticleService) {
+        serviceSelect.value = activeArticleService;
+      }
+      if (formEl) {
+        formEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      if (nameInput) {
+        setTimeout(() => nameInput.focus(), 450);
+      }
+    }
+
+    // Contact Form Submission
     const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('form-status');
 
     if (contactForm) {
       contactForm.addEventListener('submit', async (e) => {
         e.preventDefault();
-        formStatus.style.color = '#2563eb';
-        formStatus.textContent = 'Submitting your inquiry to our engineering desk...';
+        formStatus.style.color = '#d97706';
+        formStatus.textContent = 'Sending your message...';
 
         const payload = {
           name: document.getElementById('name').value,
@@ -320,7 +658,7 @@
           });
           if (res.ok) {
             formStatus.style.color = '#16a34a';
-            formStatus.textContent = '✓ Inquiry logged in our system! Our engineering desk will contact you shortly.';
+            formStatus.textContent = '✓ Message received! Our team will reach out shortly.';
             contactForm.reset();
           } else {
             throw new Error('Server offline');
@@ -330,7 +668,7 @@
             `Hello Vertex Nextgen Solutions,\nName: ${payload.name}\nService: ${payload.service}\nEmail: ${payload.email}\nPhone: ${payload.phone}\nBrief: ${payload.message}`
           );
           formStatus.style.color = '#0f172a';
-          formStatus.innerHTML = `✓ Ready to dispatch: <a href="https://wa.me/2348139489798?text=${waText}" target="_blank" style="color:#16a34a; font-weight:700; text-decoration:underline;">Click here to send via WhatsApp immediately &rarr;</a>`;
+          formStatus.innerHTML = `✓ Ready to send: <a href="https://wa.me/2348139489798?text=${waText}" target="_blank" style="color:#16a34a; font-weight:700; text-decoration:underline;">Click here to send via WhatsApp immediately &rarr;</a>`;
         }
       });
     }
