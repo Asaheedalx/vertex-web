@@ -451,8 +451,8 @@
             </select>
           </div>
           <div class="form-group">
-            <label for="message">Tell Us About Your Project *</label>
-            <textarea id="message" name="message" rows="4" required placeholder="Briefly describe your business and what you want to achieve..."></textarea>
+            <label for="message">Tell Us About Your Project (Optional)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Optional: briefly describe what you need..."></textarea>
           </div>
           <button type="submit" class="btn-primary" style="width: 100%;">Send Message &rarr;</button>
           <div id="form-status"></div>
@@ -660,40 +660,45 @@
           message: document.getElementById('message').value,
         };
 
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 10000);
+
         try {
-          const res = await fetch('/api/contact', {
+          const res = await fetch('https://www.syncra.ng/api/pipeline/data', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              brand: 'vertex',
+              source: 'vertex-inquiry',
+              organization: payload.name,
+              name: payload.name,
+              phone: payload.phone,
+              email: payload.email,
+              service: payload.service,
+              message: payload.message || 'Requested a consultation',
+            }),
+            signal: controller.signal,
+          });
+
+          // Background email copy (non-blocking)
+          fetch('/api/contact', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload),
-          });
-          if (res.ok) {
-            fetch('https://www.syncra.ng/api/pipeline/data', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                brand: 'vertex',
-                source: 'vertex-inquiry',
-                organization: payload.name,
-                name: payload.name,
-                phone: payload.phone,
-                email: payload.email,
-                service: payload.service,
-                message: payload.message,
-              }),
-            }).catch(function () {});
+          }).catch(function () {});
 
+          if (res.ok) {
             formStatus.style.color = '#16a34a';
             formStatus.textContent = '✓ Message received! Our team will reach out shortly.';
             contactForm.reset();
           } else {
-            throw new Error('Server offline');
+            throw new Error('Request failed');
           }
         } catch (err) {
-          const waText = encodeURIComponent(
-            `Hello Vertex Nextgen Solutions,\nName: ${payload.name}\nService: ${payload.service}\nEmail: ${payload.email}\nPhone: ${payload.phone}\nBrief: ${payload.message}`
-          );
-          formStatus.style.color = '#0f172a';
-          formStatus.innerHTML = `✓ Ready to send: <a href="https://wa.me/2348139489798?text=${waText}" target="_blank" style="color:#16a34a; font-weight:700; text-decoration:underline;">Click here to send via WhatsApp immediately &rarr;</a>`;
+          formStatus.style.color = '#dc2626';
+          formStatus.textContent = 'Unable to send right now. Please try again or call +234 813 948 9798.';
+        } finally {
+          clearTimeout(timeoutId);
         }
       });
     }

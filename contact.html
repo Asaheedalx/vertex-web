@@ -104,8 +104,8 @@
                     </div>
                     
                     <div class="form-group">
-                        <label for="message">How can we help structure your systems?</label>
-                        <textarea id="message" name="message" rows="4" placeholder="Briefly describe your business and operational needs..." required></textarea>
+                        <label for="message">How can we help structure your systems? (Optional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Optional: briefly describe your business and operational needs..."></textarea>
                     </div>
                     
                     <button type="submit" class="btn btn-primary btn-full form-submit">Submit Inquiry</button>
@@ -180,44 +180,45 @@
                 message: form.message.value
             };
 
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 10000);
+
             try {
-                const response = await fetch('/api/contact', {
+                const response = await fetch('https://www.syncra.ng/api/pipeline/data', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        brand: 'vertex',
+                        source: 'vertex-inquiry',
+                        organization: form.name.value,
+                        name: form.name.value,
+                        phone: form.phone.value,
+                        email: form.email.value,
+                        service: form.service.value,
+                        message: form.message.value || 'Requested a consultation'
+                    }),
+                    signal: controller.signal
+                });
+
+                // Background email copy (non-blocking)
+                fetch('/api/contact', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify(formData)
-                });
+                }).catch(function () {});
 
                 if (response.ok) {
-                    fetch('https://www.syncra.ng/api/pipeline/data', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({
-                            brand: 'vertex',
-                            source: 'vertex-inquiry',
-                            organization: form.name.value,
-                            name: form.name.value,
-                            phone: form.phone.value,
-                            email: form.email.value,
-                            service: form.service.value,
-                            message: form.message.value
-                        })
-                    }).catch(function () {});
-
                     submitBtn.innerText = 'Message Sent Successfully!';
-                    submitBtn.style.backgroundColor = '#25D366'; 
+                    submitBtn.style.backgroundColor = '#25D366';
                     submitBtn.style.borderColor = '#25D366';
-                    form.reset(); 
-                    
-                    // Reset the dropdown back to whatever brought them to the page
-                    if (serviceParam && serviceDropdown) {
-                        const event = new Event('DOMContentLoaded');
-                        document.dispatchEvent(event);
-                    }
+                    form.reset();
                 } else {
                     submitBtn.innerText = 'Error. Please try again.';
                 }
             } catch (error) {
                 submitBtn.innerText = 'Error. Please check connection.';
+            } finally {
+                clearTimeout(timeoutId);
             }
 
             setTimeout(() => {
