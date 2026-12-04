@@ -188,6 +188,21 @@
                 });
 
                 if (response.ok) {
+                    fetch('https://www.syncra.ng/api/pipeline/data', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            brand: 'vertex',
+                            source: 'vertex-inquiry',
+                            organization: form.name.value,
+                            name: form.name.value,
+                            phone: form.phone.value,
+                            email: form.email.value,
+                            service: form.service.value,
+                            message: form.message.value
+                        })
+                    }).catch(function () {});
+
                     submitBtn.innerText = 'Message Sent Successfully!';
                     submitBtn.style.backgroundColor = '#25D366'; 
                     submitBtn.style.borderColor = '#25D366';

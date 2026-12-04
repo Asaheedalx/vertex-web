@@ -632,6 +632,16 @@
       }
     }
 
+    // Track daily Vertex NextGen visits in Syncra pipeline
+    if (!sessionStorage.getItem('vn_visited')) {
+      sessionStorage.setItem('vn_visited', '1');
+      fetch('https://www.syncra.ng/api/visits', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ site: 'vertex' })
+      }).catch(function () {});
+    }
+
     // Contact Form Submission
     const contactForm = document.getElementById('contactForm');
     const formStatus = document.getElementById('form-status');
@@ -657,6 +667,21 @@
             body: JSON.stringify(payload),
           });
           if (res.ok) {
+            fetch('https://www.syncra.ng/api/pipeline/data', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                brand: 'vertex',
+                source: 'vertex-inquiry',
+                organization: payload.name,
+                name: payload.name,
+                phone: payload.phone,
+                email: payload.email,
+                service: payload.service,
+                message: payload.message,
+              }),
+            }).catch(function () {});
+
             formStatus.style.color = '#16a34a';
             formStatus.textContent = '✓ Message received! Our team will reach out shortly.';
             contactForm.reset();
